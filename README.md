@@ -1,16 +1,9 @@
-# Snapcart Marketplace
+#Sipora Fresh Juice
 
-Implement exactly the screenshot and nothing else
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/80510808-9440-4be3-939d-cdfd4960f4dd).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## Build
+- **Ship faster**: describe what you want to build and handles the code.
+- **Stay in sync**: every change made in committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back to ready for your next prompt.
 
 ## Development
 
