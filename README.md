@@ -1,4 +1,4 @@
-#Sipora Fresh Juice
+# Sipora Fresh Juice
 
 ## Build
 - **Ship faster**: describe what you want to build and handles the code.
